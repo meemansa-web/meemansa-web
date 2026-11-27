@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Meemansa%20Sakhala&fontSize=52&fontColor=0b1220&desc=Java%20Full%20Stack%20Developer%20%7C%20Software%20Engineer%20%7C%20IT%20Student&descSize=18&descAlignY=65&animation=twinkling)
+![header](https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Meemansa%20Sakhla&fontSize=52&fontColor=0b1220&desc=Java%20Full%20Stack%20Developer%20%7C%20Software%20Engineer%20%7C%20IT%20Student&descSize=18&descAlignY=65&animation=twinkling)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7dd3fc&center=true&vCenter=true&width=700&lines=Building+secure+backends+with+Spring+Boot;Java+Full+Stack+Developer;Secure+E-Commerce+%7C+JWT+%7C+Hibernate;Real-time+drone+missions+with+Temporal+%26+WebSockets;Open+to+work+%E2%80%94+let%27s+build+something)](https://github.com/meemansa-web)
 
